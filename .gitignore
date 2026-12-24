@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.llm/
+.agents/
+agent/
+.claude/skills/
+
+# Generated synthetic data (regenerate with `make generate`). Committed outputs/ hold the figures.
+data/

@@ -1,0 +1,86 @@
+{
+  "good_friday": [
+    {
+      "fiscal_year": 2015,
+      "fiscal_week": 9,
+      "doy": "Apr 03"
+    },
+    {
+      "fiscal_year": 2016,
+      "fiscal_week": 8,
+      "doy": "Mar 25"
+    },
+    {
+      "fiscal_year": 2017,
+      "fiscal_week": 11,
+      "doy": "Apr 14"
+    },
+    {
+      "fiscal_year": 2018,
+      "fiscal_week": 8,
+      "doy": "Mar 30"
+    },
+    {
+      "fiscal_year": 2019,
+      "fiscal_week": 11,
+      "doy": "Apr 19"
+    },
+    {
+      "fiscal_year": 2020,
+      "fiscal_week": 10,
+      "doy": "Apr 10"
+    },
+    {
+      "fiscal_year": 2021,
+      "fiscal_week": 9,
+      "doy": "Apr 02"
+    },
+    {
+      "fiscal_year": 2022,
+      "fiscal_week": 11,
+      "doy": "Apr 15"
+    },
+    {
+      "fiscal_year": 2023,
+      "fiscal_week": 10,
+      "doy": "Apr 07"
+    },
+    {
+      "fiscal_year": 2024,
+      "fiscal_week": 8,
+      "doy": "Mar 29"
+    },
+    {
+      "fiscal_year": 2025,
+      "fiscal_week": 11,
+      "doy": "Apr 18"
+    },
+    {
+      "fiscal_year": 2026,
+      "fiscal_week": 9,
+      "doy": "Apr 03"
+    },
+    {
+      "fiscal_year": 2027,
+      "fiscal_week": 8,
+      "doy": "Mar 26"
+    },
+    {
+      "fiscal_year": 2028,
+      "fiscal_week": 11,
+      "doy": "Apr 14"
+    },
+    {
+      "fiscal_year": 2029,
+      "fiscal_week": 8,
+      "doy": "Mar 30"
+    },
+    {
+      "fiscal_year": 2030,
+      "fiscal_week": 11,
+      "doy": "Apr 19"
+    }
+  ],
+  "gregorian_day_span": 24,
+  "distinct_fiscal_weeks": 4
+}

@@ -1,0 +1,19 @@
+# Fiscal-calendar arena configuration.
+# Calendar: the NRF 4-5-4 retail standard by default.
+calendar:
+  pattern: "4-5-4"        # one of 4-4-5 | 4-5-4 | 5-4-4
+  anchor_month: 1         # fiscal year ends in the <weekday> nearest this month/day ...
+  anchor_day: 31          # ... i.e. the Saturday nearest 31 January
+  week_start: "Sunday"    # retail weeks run Sunday -> Saturday
+
+# Planted-truth synthetic demand. Everything below is seeded and reproducible.
+generation:
+  start_fiscal_year: 2015
+  end_fiscal_year: 2024   # deliberately spans the 53-week FY2023
+  base_demand: 1000.0     # units per week for a "flat" series
+  trend_per_year: 0.0     # fractional growth per fiscal year (0 = dead flat)
+  seasonal_amplitude: 0.30  # peak fiscal-week seasonal swing for "seasonal" series
+  holiday_lift: 0.60      # fractional demand lift on a holiday week
+  noise_sd: 0.02          # multiplicative noise std-dev on observed demand
+  holiday_country: "US"
+  seed: 806

@@ -1,0 +1,23 @@
+{
+  "phantom_cv_calendar_pct": 10.964818407091329,
+  "phantom_cv_fiscal_perweek_pct": 0.0,
+  "yoy_naive_pct": 7.692307692307687,
+  "yoy_fiscal_pct": 0.0,
+  "rmse_calendar_month": 143.1440048864862,
+  "rmse_fiscal_weekly": 2.685034628006332,
+  "cv_by_view_pct": {
+    "weekly": 0.0,
+    "fiscal_month_total": 10.964818407091329,
+    "fiscal_month_per_week": 0.0,
+    "calendar_month_total": 10.964818407091329
+  },
+  "checklist": [
+    "Find out what fiscal calendar the business runs on before modeling.",
+    "Forecast at the weekly (or daily) grain and aggregate up; never resample to calendar months.",
+    "Include period length, trading days and a 53-week flag as regressors.",
+    "Align year-over-year by fiscal week, handling week 53 explicitly.",
+    "Place holidays in the fiscal week they actually fall in.",
+    "Backtest with fiscal-aware rolling origins so evaluation does not leak.",
+    "Gregorian months are fine for purely operational daily series with no fiscal reporting."
+  ]
+}

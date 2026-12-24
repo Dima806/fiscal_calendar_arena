@@ -1,0 +1,27 @@
+{
+  "metrics": [
+    {
+      "model": "calendar_month",
+      "rmse": 143.144,
+      "mase": 4.757
+    },
+    {
+      "model": "seasonal_naive_by_date",
+      "rmse": 50.8761,
+      "mase": 1.6556
+    },
+    {
+      "model": "seasonal_naive_by_fiscal_week",
+      "rmse": 18.7777,
+      "mase": 0.5629
+    },
+    {
+      "model": "fiscal_weekly",
+      "rmse": 2.685,
+      "mase": 0.0827
+    }
+  ],
+  "best": "fiscal_weekly",
+  "worst": "calendar_month",
+  "rmse_reduction_vs_calendar_month": 0.9812424234592599
+}

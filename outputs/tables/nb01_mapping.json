@@ -1,0 +1,37 @@
+[
+  {
+    "gregorian_date": "2023-01-29",
+    "fiscal_year": 2023,
+    "quarter": 1,
+    "period": 1,
+    "week": 1
+  },
+  {
+    "gregorian_date": "2023-11-23",
+    "fiscal_year": 2023,
+    "quarter": 4,
+    "period": 10,
+    "week": 43
+  },
+  {
+    "gregorian_date": "2023-12-25",
+    "fiscal_year": 2023,
+    "quarter": 4,
+    "period": 11,
+    "week": 48
+  },
+  {
+    "gregorian_date": "2024-02-03",
+    "fiscal_year": 2023,
+    "quarter": 4,
+    "period": 12,
+    "week": 53
+  },
+  {
+    "gregorian_date": "2024-02-04",
+    "fiscal_year": 2024,
+    "quarter": 1,
+    "period": 1,
+    "week": 1
+  }
+]

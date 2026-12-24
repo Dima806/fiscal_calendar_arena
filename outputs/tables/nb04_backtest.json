@@ -1,0 +1,51 @@
+[
+  {
+    "test_year": 2018,
+    "calendar_month": 4.6043,
+    "fiscal_weekly": 0.1431,
+    "snaive_by_date": 1.5081,
+    "snaive_by_fiscal_week": 0.6247
+  },
+  {
+    "test_year": 2019,
+    "calendar_month": 4.3408,
+    "fiscal_weekly": 0.1124,
+    "snaive_by_date": 0.4968,
+    "snaive_by_fiscal_week": 0.4968
+  },
+  {
+    "test_year": 2020,
+    "calendar_month": 4.0713,
+    "fiscal_weekly": 0.0725,
+    "snaive_by_date": 0.6449,
+    "snaive_by_fiscal_week": 0.6449
+  },
+  {
+    "test_year": 2021,
+    "calendar_month": 5.8649,
+    "fiscal_weekly": 0.0839,
+    "snaive_by_date": 0.6422,
+    "snaive_by_fiscal_week": 0.6422
+  },
+  {
+    "test_year": 2022,
+    "calendar_month": 5.6426,
+    "fiscal_weekly": 0.0871,
+    "snaive_by_date": 0.6102,
+    "snaive_by_fiscal_week": 0.6102
+  },
+  {
+    "test_year": 2023,
+    "calendar_month": 6.2678,
+    "fiscal_weekly": 0.0839,
+    "snaive_by_date": 0.6376,
+    "snaive_by_fiscal_week": 0.6657
+  },
+  {
+    "test_year": 2024,
+    "calendar_month": 4.757,
+    "fiscal_weekly": 0.0827,
+    "snaive_by_date": 1.6556,
+    "snaive_by_fiscal_week": 0.5629
+  }
+]
